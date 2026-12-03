@@ -36,46 +36,63 @@ I'm a Systems Analysis and Development student at IFNMG – Campus Araçuaí, in
 <img src="https://skillicons.dev/icons?i=java,js,react,nodejs,firebase,mysql,git,github,linux,cpp" />
 </p>
 
-## Featured projects
 
-<table>
+
+## 🚀 Featured Projects
+
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArthurLemos8/PulseMine">PulseMine</a></h3>
-      <p>Mining equipment vibration monitoring project using Arduino Mega 2560 and an ADXL345 accelerometer, with an API for collecting and managing readings.</p>
-      <sub>JavaScript · Arduino · Node.js · Prisma</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArthurLemos8/PortoAlize">PortoAlize</a></h3>
-      <p>Application project built with a React Native mobile experience and a web version, sharing a Firebase backend.</p>
-      <sub>TypeScript · React Native · Vite · Firebase</sub>
+    <td>
+      <sub>PROJECT_001 / HARDWARE & SOFTWARE</sub>
+      <h3> <a href="https://github.com/ArthurLemos8/PulseMine">PulseMine ↗</a></h3>
+      <p>Mining equipment vibration monitoring system integrating Arduino sensors and an API for collecting and managing vibration data.</p>
+      <img src="https://skillicons.dev/icons?i=js,arduino,nodejs,prisma" height="30" />
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArthurLemos8/UpBlog">UpBlog</a></h3>
-      <p>A mini blog application with authentication and data management using Firebase.</p>
-      <sub>JavaScript · React · Firebase · Vite</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArthurLemos8/StockControl">StockControl</a></h3>
-      <p>Stock control project focused on practicing application development with Java.</p>
-      <sub>Java</sub>
+    <td>
+      <sub>PROJECT_002 / MOBILE & WEB</sub>
+      <h3> <a href="https://github.com/ArthurLemos8/PortoAlize">PortoAlize ↗</a></h3>
+      <p>Application with a React Native mobile experience and a web version, sharing a Firebase backend.</p>
+      <img src="https://skillicons.dev/icons?i=react,ts,vite,firebase" height="30" />
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArthurLemos8/Task-Manager-">Task Manager</a></h3>
-      <p>Task management application developed as a Java backend project.</p>
-      <sub>Java 17 · Spring Boot · MySQL</sub>
+    <td>
+      <sub>PROJECT_003 / WEB DEVELOPMENT</sub>
+      <h3> <a href="https://github.com/ArthurLemos8/UpBlog">UpBlog ↗</a></h3>
+      <p>A mini blog application featuring user authentication and cloud-based data management.</p>
+      <img src="https://skillicons.dev/icons?i=js,react,firebase,vite" height="30" />
+      <br/>
+      <a href="https://miniblog-23922.web.app">↗ Live Demo</a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ArthurLemos8/PlayScore">PlayScore</a></h3>
+  </tr>
+  <tr>
+    <td>
+      <sub>PROJECT_004 / SOFTWARE DEVELOPMENT</sub>
+      <h3> <a href="https://github.com/ArthurLemos8/StockControl">StockControl ↗</a></h3>
+      <p>Stock management project focused on practicing application development with Java.</p>
+      <img src="https://skillicons.dev/icons?i=java" height="30" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <sub>PROJECT_005 / BACKEND DEVELOPMENT</sub>
+      <h3> <a href="https://github.com/ArthurLemos8/Task-Manager-">Task Manager ↗</a></h3>
+      <p>Task management application developed with a Java backend and relational database.</p>
+      <img src="https://skillicons.dev/icons?i=java,spring,mysql" height="30" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <sub>PROJECT_006 / IN DEVELOPMENT</sub>
+      <h3> <a href="https://github.com/ArthurLemos8/PlayScore">PlayScore ↗</a></h3>
       <p>Project currently in development.</p>
-      <sub>JavaScript</sub>
+      <img src="https://skillicons.dev/icons?i=js" height="30" />
     </td>
   </tr>
 </table>
+
 
 ## GitHub overview
 
