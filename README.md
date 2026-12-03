@@ -33,7 +33,7 @@ I'm a Systems Analysis and Development student at IFNMG – Campus Araçuaí, in
 ## Technologies
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,nodejs,mysql,firebase,git,github,arduino,vscode&theme=dark" alt="Technologies and tools"/>
+<img src="https://skillicons.dev/icons?i=java,js,react,nodejs,firebase,mysql,git,github,linux,cpp" />
 </p>
 
 ## Featured projects
