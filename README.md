@@ -7,8 +7,7 @@
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3200&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Systems+Analysis+and+Development+student;Interested+in+Backend+and+Web+Development;Learning%2C+building%2C+and+improving+every+day" alt="Animated introduction"/>
-
+  
   <br/>
 
   <a href="https://arthurlemos8.github.io/Portfolio/">Portfolio</a>
@@ -19,16 +18,33 @@
 
 </div>
 
----
 
-## About me
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Systems+Analysis+and+Development+Student;Software+Development+Enthusiast;Always+Learning.+Always+Building." />
+</p>
 
-I'm a Systems Analysis and Development student at IFNMG – Campus Araçuaí, interested in software development and building practical solutions.
+<p align="center">
+  Technology enthusiast focused on software development,
+  problem-solving and building practical solutions.
+  Constantly exploring new technologies and improving
+  my skills through hands-on projects.
+</p>
 
-- 🎓 Studying Systems Analysis and Development.
-- 💻 Exploring backend and web development.
-- 🌱 Currently improving my skills in Java, JavaScript, React, databases, and software engineering.
-- 🚀 I enjoy learning by building projects and solving real problems.
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/EDUCATION-IFNMG-172554?style=for-the-badge&labelColor=0f172a" />
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/FOCUS-DEVELOPMENT-172554?style=for-the-badge&labelColor=0f172a" />
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/MINDSET-LEARNING-172554?style=for-the-badge&labelColor=0f172a" />
+    </td>
+  </tr>
+</table>
+
+
 
 ## Technologies
 
